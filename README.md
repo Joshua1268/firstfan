@@ -1,37 +1,19 @@
 # FirstFan
 
-**Tes futurs clients testent ton app.**
+Tes futurs clients testent ton app.
 
-FirstFan met en relation des développeurs qui ont une app web et zéro vrai utilisateur avec des professionnels vérifiés du métier visé : comptables, restauratrices, commerçants, livreurs... Ces professionnels testent l'app pour de vrai, laissent des preuves de leur passage et un avis honnête. Ceux qui l'adoptent deviennent ses premiers clients, et FirstFan mesure qui revient.
+FirstFan met en relation des développeurs qui ont une app web et zéro vrai utilisateur avec des professionnels vérifiés du métier visé : comptables, restauratrices, commerçants, livreurs... Ils testent l'app pour de vrai, laissent des preuves de leur passage et un avis honnête. Ceux qui l'adoptent deviennent ses premiers clients, et FirstFan mesure qui revient.
 
-## Le problème
+Un MVP qu'on montre à ses proches récolte des « c'est super », rarement des utilisateurs. FirstFan donne accès directement aux personnes pour qui l'app est faite.
 
-Un développeur construit un MVP, le montre, entend « c'est super »... et personne ne l'utilise. Sans vrais utilisateurs ni retours honnêtes, il abandonne ou recommence. FirstFan lui donne accès directement aux personnes pour qui l'app est faite.
+## Ce que fait la plateforme
 
-## Fonctionnalités
+Le développeur dépose son app (lien, description, captures) et reçoit un certificat d'antériorité : une empreinte SHA-256 horodatée du projet. Il écrit un scénario de test en étapes pour un métier cible, et la plateforme lui propose en tête de liste les testeurs vérifiés les plus pertinents. Il suit les tests en direct (étapes validées, captures, réponses), valide et note chacun, puis voit qui utilise encore l'app à J1, J7 et J30 grâce à un script de suivi d'une ligne.
 
-### Pour le développeur
+Le testeur a un profil métier vérifié après contrôle. Il reçoit les invitations qui correspondent à son métier, fait le test sur son téléphone étape par étape et laisse un avis structuré : utilité pour son métier, points bloquants, intention de payer. Sa rémunération est créditée après validation et il la retire sur son mobile money quand il veut.
 
-- **Dépôt de l'app** : nom, lien, description et captures.
-- **Certificat d'antériorité** : empreinte SHA-256 horodatée du projet, téléchargeable.
-- **Scénario de test** en étapes, pour un métier cible.
-- **Recommandation de testeurs** : les profils vérifiés les plus pertinents pour l'app sont proposés en tête de liste.
-- **Suivi en direct** des tests : étapes validées, captures, réponses.
-- **Validation et notation** de chaque test.
-- **Tableau d'adoption** : qui utilise encore l'app à J1, J7 et J30, grâce à un script de suivi d'une ligne.
-
-### Pour le testeur professionnel
-
-- **Profil métier vérifié** : badge « Métier vérifié » après contrôle.
-- **Invitations** aux tests qui correspondent à son métier.
-- **Test guidé** sur téléphone, étape par étape, avec réponse et capture.
-- **Avis structuré** : utilité pour son métier, points bloquants, intention de payer.
-- **Gains** : la rémunération est créditée après validation, et le testeur la retire sur son mobile money quand il le souhaite.
-
-### Pour l'équipe
-
-- **Back-office** : vérification des profils, suivi des campagnes et des paiements, gestion des litiges.
+L'équipe dispose d'un back-office pour vérifier les profils et suivre les campagnes, les paiements et les litiges.
 
 ## Stack
 
-Django et Django REST framework, PostgreSQL, Next.js et React, Tailwind CSS, Motion. Le projet est entièrement conteneurisé avec Docker.
+Django et Django REST framework, PostgreSQL, Next.js et React, Tailwind CSS, Motion. Tout tourne dans Docker.
